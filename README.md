@@ -50,11 +50,6 @@ const wesley = {
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=wesleyls011&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3178C6&icon_color=3178C6&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wesleyls011&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3178C6&langs_count=6" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=wesleyls011&theme=tokyonight&hide_border=true&background=0d1117&ring=3178C6&fire=3178C6&currStreakLabel=3178C6&locale=en" alt="GitHub streak" />
 </p>
 
